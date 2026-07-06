@@ -1,0 +1,3 @@
+AUTH = "/auth"
+
+BOOKING = "/booking"

@@ -1,0 +1,17 @@
+venv/
+.env
+
+__pycache__/
+*.pyc
+
+logs/
+reports/
+allure-results/
+allure-report/
+
+.pytest_cache/
+
+.idea/
+.vscode/
+
+*.egg-info/

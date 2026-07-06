@@ -1,0 +1,11 @@
+pytest
+requests
+python-dotenv
+PyYAML
+loguru
+jsonschema
+pydantic
+pytest-html
+allure-pytest
+Faker
+tenacity
